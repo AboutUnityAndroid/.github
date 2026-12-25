@@ -11,6 +11,8 @@
 
 ## 原生交互
 
+- [MediaPipeUnityPlugin](https://github.com/AboutUnity/MediaPipeUnityPlugin) 提供 Unity 的 MediaPipe 集成和 Android 构建说明。
+
 - **Activity 回调与后台服务**　[AndroidActivityResult](https://github.com/AboutUnityAndroid/AndroidActivityResult) · [unity-background-service](https://github.com/AboutUnityAndroid/unity-background-service)
 - **输入、键盘与振动**　[unity-keyboard-hack](https://github.com/AboutUnityAndroid/unity-keyboard-hack) · [InputField-Native-Android-For-Unity](https://github.com/AboutUnityAndroid/InputField-Native-Android-For-Unity) · [Vibration](https://github.com/AboutUnityAndroid/Vibration)
 
